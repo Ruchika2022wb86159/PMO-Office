@@ -8,3 +8,4 @@ Inventory Items:
 - Keyboard
 - Mouse
 
+Inventory updated with new project details
